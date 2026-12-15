@@ -149,7 +149,7 @@ Mobile builds are managed via GitHub Actions CI/CD pipelines.
 | **J** | Beat FX Toggle (Deck 2) |
 | **SPACE** | Toggle Browser View |
 | **I** | Toggle Track Info View |
-| **TAB** | Toggle Settings View |
+| **TAB** | Toggle Settings View | 
 | **M** | Toggle Mixer View |
 | **ESC** | Back / Exit View |
 
